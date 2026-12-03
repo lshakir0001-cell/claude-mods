@@ -1,0 +1,7 @@
+{
+  "name": "usage-monitor",
+  "version": "0.1.0",
+  "description": "Shows the 5-hour and weekly usage limits and the context window fill above the prompt",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
