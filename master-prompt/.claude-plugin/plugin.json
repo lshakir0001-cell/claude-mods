@@ -1,0 +1,7 @@
+{
+  "name": "master-prompt",
+  "version": "0.1.0",
+  "description": "A Master prompt button and /master command that rewrite your draft into a more ambitious, detailed prompt",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
