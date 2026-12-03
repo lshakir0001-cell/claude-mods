@@ -1,0 +1,7 @@
+{
+  "name": "cache-timer",
+  "version": "0.1.0",
+  "description": "Shows whether the prompt cache is warm and how long until it expires",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
