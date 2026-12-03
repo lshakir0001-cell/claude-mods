@@ -1,0 +1,9 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "lshakir0001-cell" },
+  "plugins": [
+    { "name": "master-prompt", "source": "./master-prompt", "description": "A Master prompt button and /master command that rewrite your draft into a more ambitious, detailed prompt" },
+    { "name": "usage-monitor", "source": "./usage-monitor", "description": "Shows the 5-hour and weekly usage limits and the context window fill above the prompt" },
+    { "name": "cache-timer", "source": "./cache-timer", "description": "Shows whether the prompt cache is warm and how long until it expires" }
+  ]
+}
